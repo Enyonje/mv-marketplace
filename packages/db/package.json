@@ -1,0 +1,15 @@
+{
+  "name": "mv-db",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "prisma": "^7.1.0"
+  },
+  "scripts": {
+    "migrate": "pnpm dlx prisma migrate dev --name init --schema=./schema.prisma --config=./prisma.config.js",
+    "generate": "pnpm dlx prisma generate --schema=./schema.prisma --config=./prisma.config.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.1.0"
+  }
+}

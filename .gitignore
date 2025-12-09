@@ -1,0 +1,13 @@
+# Node
+node_modules/
+pnpm-lock.yaml
+
+# Prisma
+packages/db/prisma/migrations/
+
+# Environment
+.env
+.env.local
+
+# Docker
+*.log

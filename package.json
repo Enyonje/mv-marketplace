@@ -1,0 +1,13 @@
+{
+  "name": "mv-marketplace",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {},
+  "scripts": {
+    "bootstrap": "pnpm -w install",
+    "up:db": "docker compose up -d",
+    "down:db": "docker compose down -v",
+    "migrate": "pnpm --filter db dlx prisma migrate dev --config=./packages/db/prisma.config.js --schema=./packages/db/schema.prisma --name init",
+    "gen": "pnpm --filter db dlx prisma generate --config=./packages/db/prisma.config.js --schema=./packages/db/schema.prisma"
+  }
+}
